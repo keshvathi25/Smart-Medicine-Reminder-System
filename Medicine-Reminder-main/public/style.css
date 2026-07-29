@@ -1,0 +1,14 @@
+.recent-medicines-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 10px;
+}
+
+.recent-medicine-card {
+    min-width: 180px;
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 10px;
+}
